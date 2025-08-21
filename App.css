@@ -1,0 +1,149 @@
+*{
+  text-align: right;
+}
+.quiz {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice {
+  cursor: pointer;
+  padding: 10px 15px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  color: black;
+
+}
+
+.choice:hover {
+  background-color: #ddd;
+}
+
+.choice.selected {
+  background-color: #aeb908;
+  color: white;
+}
+
+.choice.disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #1976d2;
+}
+
+.submit-btn.disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.score {
+  margin-top: 20px;
+  color: #333;
+}
+.navbar-brand{
+  color: #1976d2;
+  text-decoration: line-through;
+}
+.home{
+  align-items: center;
+background: 
+  linear-gradient(rgba(0, 0, 0, 0.668), rgba(0, 0, 0, 0.652)),
+  url("https://static.vecteezy.com/system/resources/thumbnails/008/889/844/small_2x/quiz-set-in-doodle-style-illustration-icon-question-symbol-for-print-and-design-quiz-and-exam-concept-isolated-element-on-black-background-collection-of-sign-for-school-and-event-vector.jpg");
+
+background-position: center;
+
+;
+  width: 1500px;
+  height: 700px;
+}
+.home h1{
+  text-align: center;
+  font-size: 100px;
+  border-radius: 20px;
+  color: red;
+}
+.home img{
+  width: 400px;
+  height: 400px;
+  margin-right: 550px;
+  
+ 
+}
+
+.home h2{
+  text-align: center;
+  font-size: 70px;
+  color: red;
+  text-decoration:solid;
+  margin-right: 10px;
+  
+  
+}
+body{
+ background-color: #2196f3;
+}
+.diff{
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 150px;
+  margin-left: 80px;
+  margin-right: 80px;
+
+  
+  ;
+ 
+}
+.text{
+ text-align: center;
+ font-size: 50px;
+ color: red;
+
+}
+.cards{
+  background: linear-gradient(rgba(0, 0, 0, 0.668), rgba(0, 0, 0, 0.652)),
+ url("https://static.vecteezy.com/system/resources/thumbnails/008/889/844/small_2x/quiz-set-in-doodle-style-illustration-icon-question-symbol-for-print-and-design-quiz-and-exam-concept-isolated-element-on-black-background-collection-of-sign-for-school-and-event-vector.jpg") ;
+  width: 1492px;
+  height: 700px;;
+}
+#body{
+  background-color:rgb(67, 251, 0);
+
+}
+#body2{
+  background-color:rgb(237, 229, 11);
+
+}#body3{
+  background-color:rgb(192, 11, 11);
+
+}
+.qtest{
+  color: green;
+  text-align: center;
+}
+
+
